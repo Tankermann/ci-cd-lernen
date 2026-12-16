@@ -1,0 +1,9 @@
+*
+!gruss.py 
+!test_gruss.py 
+!requirements.txt 
+!.gitignore 
+!.github
+!.github/workflows
+!.github/workflows/tests.yml 
+
