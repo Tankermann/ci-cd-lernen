@@ -1,2 +1,2 @@
 def begruessung(name):
-    return f"Hallo, {name} !"
+    return f"Hallo, {name}!"
